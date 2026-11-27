@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T14:33:35.614Z",
+  "generated_at": "2026-11-27T14:47:01.319Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -39,6 +39,19 @@
       "last_pushed_at": "2026-11-27T14:33:33.814Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:76": {
+      "kind": "problem",
+      "id": "76",
+      "title": "Calculate Cosine Similarity Between Vectors",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/76",
+      "path": "problems/0076-calculate-cosine-similarity-between-vectors",
+      "first_solved_at": "2026-11-27T14:46:59.394Z",
+      "last_pushed_at": "2026-11-27T14:46:59.394Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
